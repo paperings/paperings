@@ -2,9 +2,6 @@
   
 
 
-[<img width="89" height="63" alt="Image" src="https://github.com/user-attachments/assets/67a0dc88-3ebf-45ab-a796-76025169cff5" />](https://rentry.co/viaya)
-
-
 
 **cuddcomf** (˵˃ ᗜ ˂˵)
 
